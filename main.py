@@ -4,7 +4,7 @@ import discord
 from discord.ext import commands
 from discord.ui import View, Select, Button
 
-TOKEN = "MTUwOTEyOTc4NjQzMjI5NTAxMg.GY_A9e.0NxKPxYo11t7DJQfymvBo11mFUso8aLYuhFc84"
+TOKEN = os.getenv("TOKEN")
 
 SUPPORT_ROLE_ID = 1487536044718166026
 
